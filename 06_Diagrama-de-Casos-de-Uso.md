@@ -46,10 +46,10 @@ Uso Inteligente do Estado.
 O sistema deve ser intuitivo e de fácil utilização, permitindo que os usuários, mesmo sem experiência prévia, consigam realizar as principais tarefas do LembraAi de forma simples e sem complicações. Isso inclui uma interface amigável, instruções claras e um fluxo de interação natural.
 
 Tais requisitos podem ser alcançados com:
-Organização Lógica;
-Design Limpo e Simples;
-Funcionalidade Intuitiva com botões descritivos, óbvios e estratégicos;
-Feedback Visual com efeito de pressionamento ao tocar botões;
-Notificações;
-Navegação Intuitiva permitindo o usuário facilmente se localizar;
-Ajuda de Tutoriais.
+### Organização Lógica; <br>
+### Design Limpo e Simples; <br>
+### Funcionalidade Intuitiva com botões descritivos, óbvios e estratégicos; <br>
+### Feedback Visual com efeito de pressionamento ao tocar botões; <br>
+### Notificações; <br>
+### Navegação Intuitiva permitindo o usuário facilmente se localizar; <br>
+### Ajuda de Tutoriais. <br>
