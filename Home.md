@@ -16,7 +16,7 @@ Este projeto foi desenvolvido com foco na **usabilidade** e na **experiência do
 
 Sinta-se à vontade para explorar nossa documentação e contribuir com seu feedback e sugestões para tornar este projeto ainda melhor.
 
-Divirta-se no **LmebraAi**!
+Divirta-se no **LembraAi**!
 
 Atenciosamente,
 Equipe do LembraAi.
