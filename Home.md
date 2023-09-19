@@ -1,6 +1,6 @@
 # Bem-vindo à documentação do app LembraAi! #
 ---
-O **ChatOn** é um projeto desenvolvido em **Javascript** usando o **Visual Studio Code** , que visa proporcionar uma experiência de gerenciamento de agendamentos. Com este aplicativo, você poderá adicionar diversos agendamentos para diversos tipos de situações diferentes, de forma fácil e rápida.
+O **LembraAi** é um projeto desenvolvido em **Javascript** usando o **Visual Studio Code** , que visa proporcionar uma experiência de gerenciamento de agendamentos. Com este aplicativo, você poderá adicionar diversos agendamentos para diversos tipos de situações diferentes, de forma fácil e rápida.
 
 Recursos incríveis esperam por você no LembraAi. Aqui estão alguns dos pontos-chave que tornam este projeto único:
 
@@ -16,7 +16,7 @@ Este projeto foi desenvolvido com foco na **usabilidade** e na **experiência do
 
 Sinta-se à vontade para explorar nossa documentação e contribuir com seu feedback e sugestões para tornar este projeto ainda melhor.
 
-Divirta-se no **LembraAi**!
+
 
 Atenciosamente,
 Equipe do LembraAi.
