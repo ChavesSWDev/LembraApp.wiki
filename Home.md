@@ -10,7 +10,6 @@ Recursos incríveis esperam por você no LembraAi. Aqui estão alguns dos pontos
 
 3. **Exclusão de Agendamento**: Caso algum agendamento seja cancelado ou já tenha ocorrido e seja necessário excluí-lo por algum motivo, é possível realizar a exclusão dele do sistema.
 
-4. **Recuperação de Agendamento**: Caso algum agendamento seja excluído por engano, ainda é possível recuperá-lo na interface de agendamentos excluídos, podendo nela, excluir permanentemente ou recuperar o agendamento selecionado. 
 
 Este projeto foi desenvolvido com foco na **usabilidade** e na **experiência do usuário**. Nossa equipe dedicada trabalhou arduamente para criar uma interface intuitiva e agradável, garantindo que você desfrute de cada interação no LembraAi.
 
