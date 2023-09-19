@@ -18,16 +18,10 @@ O **PicsArt** é um aplicativo de edição de imagens amplamente utilizado. Ele 
 
 ## [Diagrams.net](https://app.diagrams.net/)
 
-O **Diagrams.net**, anteriormente conhecido como Draw.io, é uma ferramenta online para criação de diagramas e fluxogramas. Ela fornece uma ampla gama de recursos para criar diagramas visuais, incluindo diagramas de classes, fluxogramas, diagramas de sequência, entre outros. Pode ser útil no projeto para criar diagramas de classe ou outros tipos de diagramas que auxiliem na compreensão e visualização da estrutura do aplicativo de chat.
+O **Diagrams.net**, anteriormente conhecido como **Draw.io**, é uma ferramenta online para criação de diagramas e fluxogramas. Ela fornece uma ampla gama de recursos para criar diagramas visuais, incluindo diagramas de classes, fluxogramas, diagramas de sequência, entre outros. Pode ser útil no projeto para criar diagramas de classe ou outros tipos de diagramas que auxiliem na compreensão e visualização da estrutura do aplicativo de chat.
 
 ---
 
-## [SQL Server 2022](https://www.microsoft.com/pt-br/sql-server/sql-server-2022)
+## [SQLite](https://www.sqlite.org/index.html)
 
-O **SQL Server 2022** é a versão mais recente do sistema de gerenciamento de banco de dados da Microsoft. Ele foi projetado para oferecer recursos avançados de armazenamento, processamento e análise de dados, ajudando as empresas a lidar com grandes volumes de informações de maneira eficiente. Com o SQL Server 2022, é possível armazenar e gerenciar os dados do aplicativo de chat de forma segura e confiável.
-
----
-
-## [SQL Server Management Studio (SSMS)](https://docs.microsoft.com/pt-br/sql/ssms/sql-server-management-studio-ssms)
-
-O **SQL Server Management Studio (SSMS)** é uma ferramenta de gerenciamento e desenvolvimento para o SQL Server, fornecida pela Microsoft. Ele oferece uma interface gráfica intuitiva e poderosa para administrar e manipular bancos de dados do SQL Server. Com o SSMS, os desenvolvedores podem executar consultas, gerenciar esquemas de banco de dados, criar e modificar tabelas, entre outras tarefas de administração.
+O **SQLite** é o banco de dados interno e oficial da plataforma Android, com ele é possível modelar uma estrutura de tabelas relacionadas entre si para representar os dados do mundo real.
