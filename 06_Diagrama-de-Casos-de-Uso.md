@@ -29,11 +29,3 @@ O sistema deve ser compatível com varias plataformas como web garantindo uma ex
 Deve estar disponível 24 horas por dia, 7 dias na semana, com um tempo de inatividade mínimo planejado para manutenção.<br>
 
 
-Tais requisitos podem ser alcançados com:
-### Organização Lógica; <br>
-### Design Limpo e Simples; <br>
-### Funcionalidade Intuitiva com botões descritivos, óbvios e estratégicos; <br>
-### Feedback Visual com efeito de pressionamento ao tocar botões; <br>
-### Notificações; <br>
-### Navegação Intuitiva permitindo o usuário facilmente se localizar; <br>
-### Ajuda de Tutoriais. <br>
