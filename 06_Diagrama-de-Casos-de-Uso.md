@@ -26,7 +26,7 @@ O sistema deve ser compatível com varias plataformas como web garantindo uma ex
 
 
 ## Requisito RNF03 - Disponibilidade 
-Deve estar disponível 24 horas por dia, 7 dias na semana, com um tempo de inatividade mínimo planejado para manutenção.
+Deve estar disponível 24 horas por dia, 7 dias na semana, com um tempo de inatividade mínimo planejado para manutenção.<br>
 
 
 Tais requisitos podem ser alcançados com:
