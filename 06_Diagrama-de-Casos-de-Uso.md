@@ -2,7 +2,7 @@
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br><br><br>
 
-![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/diagramacasosuso.drawio.png)<br><br><br><br>
+![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/)<br><br><br><br>
 
 Requisitos Funcionais de Usuário
 
