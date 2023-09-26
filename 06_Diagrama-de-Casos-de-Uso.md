@@ -7,29 +7,26 @@ As funcionalidades que o usuário poderá executar no sistema serão descritas n
 O Usuário é o ator responsável por todas as operações no sistema. A seguir, são descritos os requisitos funcionais de usuário.
 
 ## Requisito RF01 - Apresentar funções
-É feita a apresentação de forma simples e interativa das funcionalidade do sistema.<br><br>
-
+É feita a apresentação de forma simples e interativa das funcionalidade do sistema.<br>
 
 ## Requisito RF02 - Cadastrar Empresa
-O sistema permite o usuário cadastrar sua empresa de acordo com as opções disponíveis para o ramo de trabalho especifico, selecionado pelo usuario.<br><br>
-
+O sistema permite o usuário cadastrar sua empresa de acordo com as opções disponíveis para o ramo de trabalho especifico, selecionado pelo usuário.<br>
 
 ## Requisito RF03 - Editar Cadastro
-O sistema permite ao usuário editar o cadastro, posteriormente sendo possível modificar campos já salvos no sistema.<br><br>
-
+O sistema permite ao usuário editar o cadastro, posteriormente sendo possível modificar campos já salvos no sistema.<br>
 
 # [Requisitos Não Funcionais de Usuário](#requisitos-não-funcionais-de-usuário)
 
 ## Requisito RNF01 - Segurança
-O sistema deve ser seguro e proteger as informações do usuário, com protocolos de segurança para proteger as informações dos usuários, como por exemplo criptografia, com as comunicações entre o usuário e o servidor.
+O sistema deve ser seguro e proteger as informações do usuário, com protocolos de segurança para proteger as informações dos usuários, como por exemplo criptografia, com as comunicações entre o usuário e o servidor.<br>
 
 
 ## Requisito RNF02 - Compatibilidade 
-O sistema deve ser compatível com varias plataformas como web garantindo uma experiência consistente para todos os usuarios.
+O sistema deve ser compatível com varias plataformas como web garantindo uma experiência consistente para todos os usuários.<br>
 
 
 ## Requisito RNF03 - Disponibilidade 
-Deve estar disponível 24 horas por dia, 7 dias na semana, com um tempo de inatividade mínimo planejado para manutenção.
+Deve estar disponível 24 horas por dia, 7 dias na semana, com um tempo de inatividade mínimo planejado para manutenção.<br>
 
 
 Tais requisitos podem ser alcançados com:
