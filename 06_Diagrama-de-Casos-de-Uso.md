@@ -17,30 +17,20 @@ O sistema permite o usuário cadastrar sua empresa de acordo com as opções dis
 ## Requisito RF03 - Editar Cadastro
 O sistema permite ao usuário editar o cadastro, posteriormente sendo possível modificar campos já salvos no sistema.<br><br>
 
-## Requisito RF04 - Editar Agendamento
-
-O sistema permite ao usuário editar o agendamento posteriormente.<br><br>
 
 # [Requisitos Não Funcionais de Usuário](#requisitos-não-funcionais-de-usuário)
 
-## Requisito RNFU01 - Segurança
-
+## Requisito RNF01 - Segurança
 O sistema deve ser seguro e proteger as informações do usuário, com protocolos de segurança para proteger as informações dos usuários, como por exemplo criptografia, com as comunicações entre o usuário e o servidor.
 
-## Requisito RNFU03 - Desempenho
 
-O sistema deve funcionar, sendo rápido e responsivo, possuindo uma arquitetura de alto desempenho para garantir sua fluidez, como por exemplo:
+## Requisito RNF02 - Compatibilidade 
+O sistema deve ser compatível com varias plataformas como web garantindo uma experiência consistente para todos os usuarios.
 
-### Componentização Eficiente
 
-Divida a interface do usuário em componentes pequenos e reutilizáveis;
-Evitar componentes muito grandes e complexos, pois eles podem diminuir o desempenho;
-Utilizar o conceito de "lazy loading" para carregar componentes apenas quando necessário;
-Uso Inteligente do Estado.
+## Requisito RNF03 - Disponibilidade 
+Deve estar disponível 24 horas por dia, 7 dias na semana, com um tempo de inatividade mínimo planejado para manutenção.
 
-## Requisito RNFU04 - Usabilidade
-
-O sistema deve ser intuitivo e de fácil utilização, permitindo que os usuários, mesmo sem experiência prévia, consigam realizar as principais tarefas do LembraAi de forma simples e sem complicações. Isso inclui uma interface amigável, instruções claras e um fluxo de interação natural.
 
 Tais requisitos podem ser alcançados com:
 ### Organização Lógica; <br>
