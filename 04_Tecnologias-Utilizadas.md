@@ -25,3 +25,12 @@ O **Diagrams.net**, anteriormente conhecido como **Draw.io**, é uma ferramenta 
 ## [SQLite](https://www.sqlite.org/index.html)
 
 O **SQLite** é o banco de dados interno e oficial da plataforma Android, com ele é possível modelar uma estrutura de tabelas relacionadas entre si para representar os dados do mundo real.
+
+## [Mermaid](https://mermaid.js.org/)
+
+o **Mermaid** é a ferramenta de diagramação e gráficos baseada em JavaScript que renderiza definições de texto inspiradas em Markdown para criar e modificar diagramas dinamicamente.
+
+
+
+
+
