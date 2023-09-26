@@ -2,7 +2,7 @@
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br><br><br>
 
-![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/)<br><br><br><br>
+![Diagrama de Casos de Uso](![](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=xml.drawio#RzVfbcpswEP0aHpMBxMV5tDFNZ9pMM%2BNe4qeOjBTQjECMEDbu11cy4iJI26StE%2FvB1h6tFu3ZPRK2QJQ3txyW2R1DmFqujRoLrC3XdTzgyR%2BFHFskBKAFUk5QC9kDsCE%2FsF7ZoTVBuNJYCwnGqCClCSasKHAiDAxyzg6m2yOjyABKmOIZsEkgnaPfCBJZiy7ccMDfY5Jm3ZOd4KadyWHnrDOpMojYYQSB2AIRZ0y0o7yJMFXkmby8%2B8VsvzGOC%2FGcBQ9XC%2Fb5eww%2FPcbb5i6K0q8fvCu92T2ktU74S1VbEbCWDidMb1wcOzZkDqUa1jldJoJxC6z2mAsi%2BfoId5jes4oIwgrpsmNCsHzksKQkVROClRLNRE6l4cghqwUlBY76CtoSnGenE1bhcDOCdLa3mOVY8KN00bNe10O69cCNtg9DIYGGslENA41B3TppH3lgVw40wS8gu9vPiO1lyXElU4RcNWddnKgP1ffKl23vBjBXbBW7quxJGdVDPlQKQRqrQ0YE3pQwUTMHqUWT4%2F9ApxNO6fRndDr2E3z6Z%2BPTmfE5Z6hAS3UMSCuhsKpIYhLDWV0gjHTXSXb48UFPnYytmrn2O3PdjD3Xxz91qyxsisUzegIj4xyaV2HEsv8bkjmmUJC9eXo9xbx%2Bwj0jcsuDZmyzyJ47KV7Fap5gvWp82kwD%2BZNA9iRQy8ws0KkR%2BrT%2FoTfArDciiGAl%2BElqca6EB99UUCD0DYr6w%2BjtBOWdTVAjDW3H%2BnqpoC5FJ653HQTmebj4W6mcYtn9x520xTTuuZUTzJogRqS9obSE5i8Gr6kbP7i4iyg8n25e7SIKLktg0%2Fvj8i4iaQ5v76378B8IxD8B))<br><br><br><br>
 
 Requisitos Funcionais de Usuário
 
