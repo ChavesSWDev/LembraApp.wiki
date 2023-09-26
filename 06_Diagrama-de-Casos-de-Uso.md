@@ -6,17 +6,16 @@ As funcionalidades que o usuário poderá executar no sistema serão descritas n
 
 O Usuário é o ator responsável por todas as operações no sistema. A seguir, são descritos os requisitos funcionais de usuário.
 
-## Requisito RF01 - Cadastrar Empresa
+## Requisito RF01 - Apresentar funções
+É feita a apresentação de forma simples e interativa das funcionalidade do sistema.<br><br>
 
-O sistema permite que o usuário possa cadastrar uma empresa no sistema, para permitir os agendamentos.<br><br>
 
-## Requisito RF02 - Adicionar Agendamento
+## Requisito RF02 - Cadastrar Empresa
+O sistema permite o usuário cadastrar sua empresa de acordo com as opções disponíveis para o ramo de trabalho especifico, selecionado pelo usuario.<br><br>
 
-O sistema permite ao usuário selecionar a empresa cadastrada e realizar agendamentos para aquela empresa específica.<br><br>
 
-## Requisito RF03 - Deletar agendamento
-
-O sistema permite ao usuário deletar os agendamentos selecionados, posteriormente sendo possível deletar permanentemente do sistema ou recuperá-lo.<br><br>
+## Requisito RF03 - Editar Cadastro
+O sistema permite ao usuário editar o cadastro, posteriormente sendo possível modificar campos já salvos no sistema.<br><br>
 
 ## Requisito RF04 - Editar Agendamento
 
