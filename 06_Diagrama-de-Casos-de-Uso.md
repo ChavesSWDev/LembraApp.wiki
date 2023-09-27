@@ -4,7 +4,7 @@ As funcionalidades que o usuário poderá executar no sistema serão descritas n
 
 ![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DRF01.drawio.png)<br><br>
 
-O Usuário é o ator responsável por todas as operações no sistema. A seguir, são descritos os requisitos funcionais de usuário.
+## O Usuário é o ator responsável por todas as operações no sistema. A seguir, são descritos os requisitos funcionais de usuário.
 
 ## Requisito RF01 - Apresentar funções
 
@@ -14,7 +14,7 @@ Condições | RF01 |
 | Descrição| Apresentação das funcionalidades do sistema em geral, de maneira interativa.|
 | Entradas | - |
 | Origem| Tela inicial de Boas-vindas. |
-| Destino  | Solicita a opção do usuário para assistir ao tutorial, ou se cadastrar. |
+| Destino  | Será redirecionado para a tela de cadastro requisito RF02. |
 | Ação| Após a abertura da aplicação será exibido a apresentação de primeiro acesso a aplicação, contendo a opção de assistir o tutorial ou cadastrar-se no sistema, caso o usuário opte por assistir o tutorial contendo a prévia da aplicação brevemente. Caso o usuário opte por pular o tutorial e selecionar a opção de cadastro ele será redirecionado para  tela de cadastro.|
 | Pré-Condição | O usuário deve abrir a aplicação.  | 
 | Pós-Condição | Será reservado no banco de dados na tabela "Estabelecimentos" no banco de dados, evitando a repetição do tela de apresentação.   |
@@ -33,6 +33,7 @@ Condições | RF02 |
 | Pré-Condição | Não estar cadastrado no banco de dados.  |
 | Pós-Condição | O sistema deverá exibir uma mensagem se o cadastro obteve êxito ou falha, caso a empresa não tenha cadastro será redirecionado para tela de cadastro.   |
 
+<br>
 
 ## Requisito RF03 - Editar Cadastro
 Condições | RF03 |
@@ -45,6 +46,7 @@ Condições | RF03 |
 | Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+
 <br>
 
 # [Requisitos Não Funcionais de Usuário](#requisitos-não-funcionais-de-usuário)
