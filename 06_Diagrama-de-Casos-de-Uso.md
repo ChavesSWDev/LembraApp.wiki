@@ -4,7 +4,7 @@ As funcionalidades que o usuário poderá executar no sistema serão descritas n
 
 ![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/DRF01.drawio.png)<br><br>
 
-## O Usuário é o ator responsável por todas as operações no sistema. A seguir, são descritos os requisitos funcionais de usuário.
+# Requisitos Funcionais
 
 ## Requisito RF01 - Apresentar funções
 
