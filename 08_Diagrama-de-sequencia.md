@@ -1,9 +1,8 @@
 # Diagrama de sequência
 
 ```mermaid
-
 sequenceDiagram
-participant Usuário
+    participant Usuário
     participant Sistema
 
     Note over Usuário, Sistema: Usuário acessa o sistema
@@ -22,3 +21,20 @@ participant Usuário
     else Dados Inválidos
         Sistema-->>Usuário: Erros nos Dados. Corrija.
     end
+
+    Usuário->>Sistema: Editar Cadastro da Empresa
+    Sistema-->>Usuário: Formulário de Edição com Dados Atuais
+
+    Usuário->>Sistema: Atualizar Dados da Empresa
+    Sistema->>Sistema: Validação dos Dados
+    alt Dados Válidos
+        Sistema-->>Usuário: Dados Validados com Sucesso
+        Usuário->>Sistema: Confirmar Atualização
+        Sistema-->>Sistema: Atualizar Dados da Empresa no Banco de Dados
+        Sistema-->>Usuário: Dados da Empresa Atualizados com Sucesso
+    else Dados Inválidos
+        Sistema-->>Usuário: Erros nos Dados. Corrija.
+    end
+
+    Note over Usuário, Sistema: Usuário finaliza a interação
+    deactivate Sistema
