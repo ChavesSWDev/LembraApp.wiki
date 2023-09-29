@@ -23,10 +23,7 @@ Empresa
 
 <br><br>
 
-### As classes
 
-Essas imagens acima exemplificam a estrutura das classes que irão se comunicar entre si para criarem relação no sistema que será desenvolvido, com a interação mútua dessas classes, será possível que um usuário cadastre uma empresa no sistema, e consiga criar agendamentos para tal empresa.
-<br><br>
 
 ### Classe Agendamentos
 
