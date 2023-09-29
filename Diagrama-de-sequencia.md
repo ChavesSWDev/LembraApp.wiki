@@ -1,5 +1,8 @@
-# Diagrama de sequencia
+# Diagrama de sequência
 
+```mermaid
+
+sequenceDiagram
 participant Usuário
     participant Sistema
 
