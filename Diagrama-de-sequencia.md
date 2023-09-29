@@ -1,0 +1,21 @@
+# Diagrama de sequencia
+
+participant Usuário
+    participant Sistema
+
+    Note over Usuário, Sistema: Usuário acessa o sistema
+
+    Usuário->>Sistema: Iniciar Cadastro de Empresa
+    activate Sistema
+    Sistema-->>Usuário: Formulário de Cadastro
+
+    Usuário->>Sistema: Preencher Dados da Empresa
+    Sistema->>Sistema: Validação dos Dados
+    alt Dados Válidos
+        Sistema-->>Usuário: Dados Validados com Sucesso
+        Usuário->>Sistema: Confirmar Cadastro
+        Sistema-->>Sistema: Salvar Empresa no Banco de Dados
+        Sistema-->>Usuário: Empresa Cadastrada com Sucesso
+    else Dados Inválidos
+        Sistema-->>Usuário: Erros nos Dados. Corrija.
+    end
