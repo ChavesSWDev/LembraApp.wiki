@@ -1,4 +1,4 @@
-# [Diagrama de caso de uso!](#Diagrama-de-caso-de-uso)
+# [Diagrama de caso de uso](#Diagrama-de-caso-de-uso)
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br>
 
