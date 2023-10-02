@@ -12,6 +12,7 @@ sequenceDiagram
     Sistema-->>Usuário: Formulário de Cadastro
 
     Usuário->>Sistema: Preencher Dados da Empresa
+    Usuário->>Sistema: Selecionar Ramo de Atividade
     Sistema->>Sistema: Validação dos Dados
     alt Dados Válidos
         Sistema-->>Usuário: Dados Validados com Sucesso
@@ -19,7 +20,7 @@ sequenceDiagram
         Sistema-->>Sistema: Salvar Empresa no Banco de Dados
         Sistema-->>Usuário: Empresa Cadastrada com Sucesso
     else Dados Inválidos
-        Sistema-->>Usuário: Erros nos Dados. Corrija.
+        Sistema-->>Usuário: Dados incorretos. Tente Novamente.
     end
 
     Usuário->>Sistema: Editar Cadastro da Empresa
@@ -33,7 +34,7 @@ sequenceDiagram
         Sistema-->>Sistema: Atualizar Dados da Empresa no Banco de Dados
         Sistema-->>Usuário: Dados da Empresa Atualizados com Sucesso
     else Dados Inválidos
-        Sistema-->>Usuário: Erros nos Dados. Corrija.
+        Sistema-->>Usuário: Dados incorretos. Tente Novamente.
     end
 
     Note over Usuário, Sistema: Usuário finaliza a interação
