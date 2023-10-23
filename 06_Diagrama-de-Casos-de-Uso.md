@@ -89,6 +89,113 @@ Condições | RF06 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
+## Requisito RF07 - Importar serviço
+Condições | RF07 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+## Requisito RF08 - Importar serviço
+Condições | RF08 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+## Requisito RF09 - Importar serviço
+Condições | RF09 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+## Requisito RF010 - Importar serviço
+Condições | RF011 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+## Requisito RF12 - Importar serviço
+Condições | RF12 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+## Requisito RF13 - Importar serviço
+Condições | RF13 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+## Requisito RF14 - Importar serviço
+Condições | RF14 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+## Requisito RF15 - Importar serviço
+Condições | RF15 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+
+
+
 
 
 <br>
