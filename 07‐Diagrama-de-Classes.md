@@ -16,9 +16,9 @@ Empresa
 
  Atividade  
 | ------ |
-| - id: int               |
-| - nome: string          |
-| - ramoAtividade: string |
+|  id: int               |
+|  nome: string          |
+|  ramoAtividade: string |
 
 
 <br><br>
