@@ -2,7 +2,7 @@
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br>
 
-![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/C%C3%B3pia%20do%20incremento-02.drawio.png)<br><br>
+![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/incremento-02.drawio.png)<br><br>
 
 # Requisitos Funcionais
 
@@ -76,7 +76,7 @@ Condições | RF05 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF06 - Importar serviço
+## Requisito RF06 - Editar serviço
 Condições | RF06 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -89,7 +89,7 @@ Condições | RF06 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF07 - Importar serviço
+## Requisito RF07 - Favoritar serviço
 Condições | RF07 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -102,7 +102,7 @@ Condições | RF07 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF08 - Importar serviço
+## Requisito RF08 - Excluir serviço
 Condições | RF08 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -115,7 +115,7 @@ Condições | RF08 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF09 - Importar serviço
+## Requisito RF09 - Criar agendamento
 Condições | RF09 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -128,7 +128,7 @@ Condições | RF09 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF010 - Importar serviço
+## Requisito RF010 - Editar agendamento
 Condições | RF011 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -141,7 +141,7 @@ Condições | RF011 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF12 - Importar serviço
+## Requisito RF12 - Alterar tema
 Condições | RF12 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -154,7 +154,7 @@ Condições | RF12 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF13 - Importar serviço
+## Requisito RF13 - Tema claro
 Condições | RF13 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -167,7 +167,7 @@ Condições | RF13 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF14 - Importar serviço
+## Requisito RF14 - Tema escuro
 Condições | RF14 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
@@ -179,23 +179,6 @@ Condições | RF14 |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
-
-## Requisito RF15 - Importar serviço
-Condições | RF15 |
-| ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
-| Efeitos colaterais | -  |
-
-
-
-
 
 
 <br>
