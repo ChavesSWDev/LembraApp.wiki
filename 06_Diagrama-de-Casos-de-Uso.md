@@ -76,6 +76,20 @@ Condições | RF05 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
+## Requisito RF06 - Importar serviço
+Condições | RF06 |
+| ------------- | ------------- |
+| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
+| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Destino  | Será redirecionado para a tela do menu inicial. |
+| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Efeitos colaterais | -  |
+
+
 
 <br>
 
