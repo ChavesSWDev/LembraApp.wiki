@@ -53,7 +53,7 @@ Condições | RF03 |
 ## Requisito RF04 - Criar serviço
 Condições | RF04 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
+| Função  | Permite que o usuário faça a criação de serviços .  |
 | Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
 | Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
