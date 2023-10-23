@@ -50,7 +50,7 @@ Condições | RF03 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais |  - |
 
-## Requisito RF04 - Importar serviço
+## Requisito RF04 - Criar serviço
 Condições | RF04 |
 | ------------- | ------------- |
 | Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
