@@ -58,23 +58,22 @@ Condições | RF04 |
 | Entradas | Nome(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer a criação de serviços clicando no botão outros logo após fazer o cadastro no requisito RF02, sendo a entrada um nome(String)
-para a criação de requsitos .|
+| Ação| O usuário pode fazer a criação de serviços clicando no botão outros, logo após fazer o cadastro no requisito RF02, sendo a entrada um nome(String) para a criação de serviço, sendo possível criar o serviço independente do ramo selecionado. Após selecionar o botão de salvar os dados doo novo serviço sera salvo no banco de dados, na tabela "TBServicos". |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
-| Efeitos colaterais | -  |
+| Pós-Condição | Será armazenado no banco de dados na tabela "TBServicos".|
+| Efeitos colaterais | - |
 
 ## Requisito RF05 - Importar serviço
 Condições | RF05 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Função  | Permite que o usuário importar, serviços de qualquer ramo de atividade pretendido.  |
+| Descrição| Possibilita o usuário importar, serviços de qualquer ramo de atividade desejado.|
+| Entradas | - |
+| Origem| Feita a escolha do serviço selecionado no menu iniciar. |
+| Destino  | Será redirecionado para a tela do menu iniciar. |
+| Ação| - .|
+| Pré-Condição | O usuário deve abrir a aplicação e ter o cadastro de serviço já cadastrado no sistema.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela ""TBServicos"".|
 | Efeitos colaterais | -  |
 
 ## Requisito RF06 - Editar serviço
@@ -155,34 +154,7 @@ Condições | RF12 |
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
 
-## Requisito RF13 - Tema claro
-Condições | RF13 |
-| ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
-| Efeitos colaterais | -  |
 
-## Requisito RF14 - Tema escuro
-Condições | RF14 |
-| ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
-| Efeitos colaterais | -  |
-
-
-<br>
 
 # [Requisitos Não Funcionais de Usuário](#requisitos-não-funcionais-de-usuário)
 
