@@ -74,7 +74,7 @@ Condições | RF05 |
 | Ação| - .|
 | Pré-Condição | O usuário deve abrir a aplicação e ter o cadastro de serviço já cadastrado no sistema.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela ""TBServicos"".|
-| Efeitos colaterais | -  |
+| Efeitos colaterais | - |
 
 ## Requisito RF06 - Editar serviço
 Condições | RF06 |
