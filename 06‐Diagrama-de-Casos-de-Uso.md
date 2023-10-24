@@ -71,9 +71,9 @@ Condições | RF05 |
 | Entradas | - |
 | Origem| Feita a escolha do serviço selecionado no menu iniciar. |
 | Destino  | Será redirecionado para a tela do menu iniciar. |
-| Ação| - .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter o cadastro de serviço já cadastrado no sistema.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela ""TBServicos"".|
+| Ação|  Após o usuário efetuar a criação do serviço no requisito RF04 pode ser feita a importação de serviço para uma ramo distinto, clicando na botão importar serviços os dados do serviço importado será salvo no banco de dados, na tabela "TBServiçosImpotados". |
+| Pré-Condição | O usuário deve abrir a aplicação e ter o cadastro do serviço já cadastrado no sistema.  | 
+| Pós-Condição | Será armazenado no banco de dados na tabela "TBServicosImportados".|
 | Efeitos colaterais | - |
 
 ## Requisito RF06 - Editar serviço
