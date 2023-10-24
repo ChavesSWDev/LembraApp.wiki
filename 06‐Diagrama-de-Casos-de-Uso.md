@@ -2,7 +2,7 @@
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br>
 
-![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/incremento-02-03.drawio.png)<br><br>
+![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/incremento02-03.drawio.png)<br><br>
 
 # Requisitos Funcionais
 
@@ -55,10 +55,11 @@ Condições | RF04 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário faça a criação de serviços.  |
 | Descrição| Após efetuado o cadastro o usuário pode fazer a criação do serviço desejado.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Entradas | Nome(String).|
+| Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Ação| O usuário pode fazer a criação de serviços clicando no botão outros logo após fazer o cadastro no requisito RF02, sendo a entrada um nome(String)
+para a criação de requsitos .|
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
