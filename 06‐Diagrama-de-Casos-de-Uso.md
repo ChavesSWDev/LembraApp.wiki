@@ -7,7 +7,6 @@ As funcionalidades que o usuário poderá executar no sistema serão descritas n
 # Requisitos Funcionais
 
 ## Requisito RF01 - Apresentar funções
-
 Condições | RF01 |
 | ------------- | ------------- |
 | Função  | Apresentar funções do sistema.  |
@@ -15,7 +14,7 @@ Condições | RF01 |
 | Entradas | - |
 | Origem| Tela inicial de Boas-vindas. |
 | Destino  | Será redirecionado para a tela de cadastro requisito RF02. |
-| Ação| Após a abertura da aplicação será exibido a apresentação de primeiro acesso a aplicação, contendo a opção de assistir o tutorial ou cadastrar-se no sistema, caso o usuário opte por assistir o tutorial contendo a prévia da aplicação brevemente. Caso o usuário opte por pular o tutorial e selecionar a opção de cadastro ele será redirecionado para  tela de cadastro.|
+| Ação| Ao iniciar a ação após a abertura da aplicação será exibido a apresentação de primeiro acesso a aplicação, contendo a opção de assistir o tutorial ou cadastrar-se no sistema, caso o usuário opte por assistir o tutorial contendo a prévia da aplicação brevemente. Caso o usuário opte por pular o tutorial e selecionar a opção de cadastro ele será redirecionado para  tela de cadastro.|
 | Pré-Condição | O usuário deve abrir a aplicação.  | 
 | Pós-Condição | Será reservado no banco de dados na tabela "Estabelecimentos" no banco de dados, evitando a repetição do tela de apresentação.   |
 | Efeitos colaterais |  - |
@@ -55,10 +54,10 @@ Condições | RF04 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário faça a criação de serviços.  |
 | Descrição| Após efetuado o cadastro o usuário pode fazer a criação do serviço desejado.|
-| Entradas | Nome(String).|
+| Entradas | Nome do serviço a ser criado:(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer a criação de serviços clicando no botão outros, logo após fazer o cadastro no requisito RF02, sendo a entrada um nome(String) para a criação de serviço, sendo possível criar o serviço independente do ramo selecionado. Após selecionar o botão de salvar os dados doo novo serviço sera salvo no banco de dados, na tabela "TBServicos". |
+| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto o usuário pode fazer a criação do serviço. Caso não seja o primeira vez que esta sendo executado, o usuário pode visualizar em um <select> os serviços já criados, contendo a opção outros que o usuário  para a criação de serviço, sendo possível criar o serviço independente do ramo selecionado. Após selecionar o botão de salvar os dados doo novo serviço será salvo no banco de dados, na tabela "TBServicos". |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "TBServicos".|
 | Efeitos colaterais | - |
@@ -66,7 +65,7 @@ Condições | RF04 |
 ## Requisito RF05 - Importar serviço
 Condições | RF05 |
 | ------------- | ------------- |
-| Função  | Permite que o usuário importar, serviços de qualquer ramo de atividade pretendido.  |
+| Função  | Permite que o usuário importe serviços de qualquer ramo de atividade pretendido.  |
 | Descrição| Possibilita o usuário importar, serviços de qualquer ramo de atividade desejado.|
 | Entradas | - |
 | Origem| Feita a escolha do serviço selecionado no menu iniciar. |
