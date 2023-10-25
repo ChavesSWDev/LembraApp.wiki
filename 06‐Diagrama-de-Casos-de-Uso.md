@@ -57,7 +57,8 @@ Condições | RF04 |
 | Entradas | Nome do serviço a ser criado:(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto o usuário pode fazer a criação do serviço. Caso não seja o primeira vez que esta sendo executado, o usuário pode visualizar em um <select> os serviços já criados, contendo a opção outros que o usuário  para a criação de serviço, sendo possível criar o serviço independente do ramo selecionado. Após selecionar o botão de salvar os dados doo novo serviço será salvo no banco de dados, na tabela "TBServicos". |
+| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" cria um novo serviço. Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <select> os serviços já criados. Sendo possível criar o serviço independente do ramo selecionado. 
+Após salvar o novo serviço, os dados devem ser salvos no banco de dados, será salvo no banco de dados, na tabela "TBServicos". |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "TBServicos".|
 | Efeitos colaterais | - |
