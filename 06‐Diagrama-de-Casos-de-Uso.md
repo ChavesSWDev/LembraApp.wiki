@@ -11,13 +11,13 @@ Condições | RF01 |
 | ------------- | ------------- |
 | Função  | Apresentar funções do sistema.  |
 | Descrição| Apresentação das funcionalidades do sistema em geral, de maneira interativa.|
-| Entradas | - |
+| Entradas | Nenhuma |
 | Origem| Tela inicial de Boas-vindas. |
 | Destino  | Será redirecionado para a tela de cadastro requisito RF02. |
-| Ação| Ao iniciar a ação após a abertura da aplicação será exibido a apresentação de primeiro acesso a aplicação, contendo a opção de assistir o tutorial ou cadastrar-se no sistema, caso o usuário opte por assistir o tutorial contendo a prévia da aplicação brevemente. Caso o usuário opte por pular o tutorial e selecionar a opção de cadastro ele será redirecionado para  tela de cadastro.|
+| Ação| Ao iniciar a ação após a abertura da aplicação será exibido a apresentação de primeiro acesso a aplicação, contendo a opção de assistir o tutorial ou cadastrar-se no sistema, caso o usuário opte por assistir o tutorial contendo a prévia da aplicação brevemente. Caso o usuário opte por pular o tutorial e selecionar a opção de cadastro ele será redirecionado para  tela de cadastro requisito RF02. |
 | Pré-Condição | O usuário deve abrir a aplicação.  | 
 | Pós-Condição | Será reservado no banco de dados na tabela "TBEstabelecimentos", evitando a repetição do tela de apresentação.   |
-| Efeitos colaterais |  - |
+| Efeitos colaterais | Nenhuma |
 
 <br>
 
@@ -32,7 +32,7 @@ Condições | RF02 |
 | Ação| Ao iniciar a ação será feita a definição de cadastro onde o usuário consegue adicionar o nome do estabelecimento (String 50 caracteres), CNPJ (int com 14 caracteres), adição de logotipo (formatos PNG e JPG) que ficará armazenado no (async storage), ramo de atividade (String com 255 caracteres), após clicar no botão azul “CADASTRAR” será redirecionado para a tela de menu inicial da aplicação. Após salvar o cadastro, os dados devem ser salvos no do banco de dados na tabela “TBCadastro”.|
 | Pré-Condição | Não estar cadastrado no banco de dados.  |
 | Pós-Condição | O sistema deverá exibir uma mensagem se o cadastro obteve êxito ou falha, caso a empresa não tenha cadastro será redirecionado para tela de cadastro.   |
-| Efeitos colaterais | -  |
+| Efeitos colaterais | Nenhum  |
 
 <br>
 
@@ -44,7 +44,7 @@ Condições | RF03 |
 | Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação o usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Ação| Ao iniciar a ação o usuário pode fazer modificações em seu cadastro podendo modificar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente. Para salvar as modificações clicar no botão em caixa alta na cor azul "SALVAR", após salvar, os dados do cadastro serão atualizados e mostrado pra o usuário. Após salvar os dados, deveram ser armazenados no banco de dados na tabela "TBEstabelecimentos". |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais |  - |
