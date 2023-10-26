@@ -16,7 +16,7 @@ Condições | RF01 |
 | Destino  | Será redirecionado para a tela de cadastro requisito RF02. |
 | Ação| Ao iniciar a ação após a abertura da aplicação será exibido a apresentação de primeiro acesso a aplicação, contendo a opção de assistir o tutorial ou cadastrar-se no sistema, caso o usuário opte por assistir o tutorial contendo a prévia da aplicação brevemente. Caso o usuário opte por pular o tutorial e selecionar a opção de cadastro ele será redirecionado para  tela de cadastro.|
 | Pré-Condição | O usuário deve abrir a aplicação.  | 
-| Pós-Condição | Será reservado no banco de dados na tabela "Estabelecimentos" no banco de dados, evitando a repetição do tela de apresentação.   |
+| Pós-Condição | Será reservado no banco de dados na tabela "TBEstabelecimentos", evitando a repetição do tela de apresentação.   |
 | Efeitos colaterais |  - |
 
 <br>
@@ -29,7 +29,7 @@ Condições | RF02 |
 | Entradas |Nome do estabelecimento variável: String(obrigatório); CNPJ:String(opcional); Logotipo: img(opcional); Ramo de atividade: String(obrigatório).  |
 | Origem| Tela de cadastro inicial de cadastro.|
 | Destino  | Tela inicial da aplicação contendo interface inicial da aplicação.  |
-| Ação| Ao iniciar a ação será feita a definição de cadastro onde o usuário consegue adicionar o nome do estabelecimento (String 50 caracteres), CNPJ (int com 14 caracteres), adição de logotipo (formatos PNG e JPG), ramo de atividade (String com 255 caracteres), após clicar no botão azul “CADASTRAR” será redirecionado para a tela inicial da aplicação, sendo salvos os dados na tabela do banco de dados “Estabelecimento”.|
+| Ação| Ao iniciar a ação será feita a definição de cadastro onde o usuário consegue adicionar o nome do estabelecimento (String 50 caracteres), CNPJ (int com 14 caracteres), adição de logotipo (formatos PNG e JPG) que ficará armazenado no (async storage), ramo de atividade (String com 255 caracteres), após clicar no botão azul “CADASTRAR” será redirecionado para a tela de menu inicial da aplicação. Após salvar o cadastro, os dados devem ser salvos no do banco de dados na tabela “TBCadastro”.|
 | Pré-Condição | Não estar cadastrado no banco de dados.  |
 | Pós-Condição | O sistema deverá exibir uma mensagem se o cadastro obteve êxito ou falha, caso a empresa não tenha cadastro será redirecionado para tela de cadastro.   |
 | Efeitos colaterais | -  |
@@ -54,13 +54,12 @@ Condições | RF04 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário faça a criação de serviços.  |
 | Descrição| Após efetuado o cadastro o usuário pode fazer a criação do serviço desejado.|
-| Entradas | Nome do serviço a ser criado:(String).|
+| Entradas | Nome do serviço a ser criado(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" cria um novo serviço. Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <select> os serviços já criados. Sendo possível criar o serviço independente do ramo selecionado. 
-Após salvar o novo serviço, os dados devem ser salvos no banco de dados, será salvo no banco de dados, na tabela "TBServicos". |
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "TBServicos".|
+| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" abrirá um campo de <txt> com limite de (50 caracteres) para inserir um nome(String). Após clicar no botão na cor azul "SALVAR", após salvo deve mostrar uma mensagem "Serviço salvo com sucesso!". Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <select> os serviços já criados. Sendo possível criar o serviço independente do ramo de atividade selecionado. Após salvar o serviço, os dados devem ser salvos no banco de dados, na tabela "TBServicos". |
+| Pré-Condição | O usuário deve ter ao menos uma empresa cadastrada.  | 
+| Pós-Condição | Todos os dados devem ser salvos no banco de dados na tabela de "TBServicos".|
 | Efeitos colaterais | - |
 
 ## Requisito RF05 - Importar serviço
