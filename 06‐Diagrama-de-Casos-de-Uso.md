@@ -44,7 +44,7 @@ Condições | RF03 |
 | Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação o usuário pode fazer modificações em seu cadastro podendo modificar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente. Para salvar as modificações clicar no botão em caixa alta na cor azul "SALVAR", após salvar, os dados do cadastro serão atualizados e mostrado pra o usuário. Após salvar os dados, deveram ser armazenados no banco de dados na tabela "TBEstabelecimentos". |
+| Ação| Ao iniciar a ação o usuário pode fazer modificações em seu cadastro podendo modificar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente. Para salvar as modificações clicar no botão em caixa alta na cor azul "SALVAR", após salvar, os dados do cadastro serão atualizados e mostrado pra o usuário. Após salvar os dados, deveram ser armazenados no banco de dados na tabela "TBEstabelecimento". |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais |  - |
