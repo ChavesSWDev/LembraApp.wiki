@@ -54,10 +54,10 @@ Condições | RF04 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário faça a criação de serviços.  |
 | Descrição| Após efetuado o cadastro o usuário pode fazer a criação do serviço desejado.|
-| Entradas | Nome do serviço a ser criado(String).|
+| Entradas | Nome(String),Ramo(string), tipo de serviço(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" abrirá um campo de <txt> com limite de (50 caracteres) para inserir um nome(String). Após clicar no botão na cor azul "SALVAR", após salvo deve mostrar uma mensagem "Serviço salvo com sucesso!". Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <select> os serviços já criados. Sendo possível criar o serviço independente do ramo de atividade selecionado. Após salvar o serviço, os dados devem ser salvos no banco de dados, na tabela "TBServicos". |
+| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" abrirá um campo de <txt> com limite de (50 caracteres) para inserir um nome(String), Ramo(String)com limite de (50 caracteres), Tipo de serviço(String)com limite de (50 caracteres). Após clicar no botão na cor azul "SALVAR", após salvo deve mostrar uma mensagem "Serviço salvo com sucesso!". Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <select> os serviços já criados. Sendo possível criar o serviço independente do ramo de atividade selecionado. Após salvar o serviço, os dados devem ser salvos no banco de dados, na tabela "TBServicos". |
 | Pré-Condição | O usuário deve ter ao menos uma empresa cadastrada.  | 
 | Pós-Condição | Todos os dados devem ser salvos no banco de dados na tabela de "TBServicos".|
 | Efeitos colaterais | - |
@@ -70,7 +70,7 @@ Condições | RF05 |
 | Entradas | Serviço já cadastrado no base de dados. |
 | Origem| Feita a escolha do serviço selecionado no menu iniciar. |
 | Destino  | Será redirecionado para a tela do menu iniciar. |
-| Ação|  Após o usuário efetuar a criação do serviço no requisito RF04 pode ser feita a importação de serviço para uma ramo distinto, clicando na botão importar serviços os dados do serviço importado será salvo no banco de dados, na tabela "TBServiçosImpotados". |
+| Ação| Ao iniciar a ação o usuário deve selecionar a criação do serviço no requisito RF04 pode ser feita a importação de serviço para uma ramo distinto, clicando na botão importar serviços os dados do serviço importado será salvo no banco de dados, na tabela "TBServiçosImpotados". |
 | Pré-Condição | O usuário deve abrir a aplicação e ter o cadastro do serviço já cadastrado no sistema.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "TBServicosImportados".|
 | Efeitos colaterais | Nenhuma |
@@ -78,12 +78,12 @@ Condições | RF05 |
 ## Requisito RF06 - Editar serviço
 Condições | RF06 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
+| Função  | Editar os campos de dados de serviços já preenchido pelo usuário.  |
+| Descrição| Edição de serviços preenchido pelo usuário.|
+| Entradas | Nome(String), Ramo(String), Tipo de serviço(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Ação| Ao clicar neste botão, o usuário terá a capacidade de modificar e atualizar informações relacionadas a um determinado serviço. Isso inclui a possibilidade de modificar o Nome(String), Ramo(String), Tipo de serviço(String). Ao utilizar essa funcionalidade, certifique-se de revisar cuidadosamente as alterações antes de confirmar, pois as modificações feitas serão aplicadas imediatamente. O recurso de edição de serviço é uma ferramenta poderosa para manter suas informações atualizadas e precisas, garantindo que os clientes obtenham as informações mais recentes e precisas sobre os serviços que você oferece. Certifique-se de salvar as alterações feitas antes de sair da página para garantir que as atualizações sejam aplicadas corretamente.|
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
