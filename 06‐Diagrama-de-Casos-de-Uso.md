@@ -120,51 +120,37 @@ Condições | RF09 |
 | Entradas | Nome(String), Telefone(String), Data(String),Horário(String), Serviços(String). |
 | Origem| Após o menu iniciar  |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação, o usuário na tela de criação de agendamento, o mesmo deve preencher os campos necessários para criar Nome(string), telefone(string),Data(String),Horário(String), Serviços(String).
-esses dados serão armazenados no banco de dados na tabela (TBAgendamento), após isso poderá voltar todos os dados para .|
+| Ação| Ao iniciar a ação, o usuário na tela de criação de agendamento, o mesmo deve preencher os campos necessários para criar Nome(string), telefone(string),Data(String),Horário(String), Serviços(String), ao clicar no botão em cor azul "Realizar agendamento" esses dados deverão ser armazenados no banco de dados na tabela (Agendamento) após o usuário criar o agendamento, será redirecionado para a aba de menu iniciar. |
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
-| Efeitos colaterais | -  |
+| Efeitos colaterais | - |
 
 ## Requisito RF010 - Editar agendamento
 Condições | RF011 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Função  | .  |
+| Descrição| .|
+| Entradas | .|
+| Origem| . |
+| Destino  | . |
+| Ação| .|
+| Pré-Condição | | 
+| Pós-Condição | |
 | Efeitos colaterais | -  |
 
 ## Requisito RF12 - Alterar tema
 Condições | RF12 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Função  | Permite que o usuário faça a alteração do tema (claro/escuro) para ser utilizado, no sistema.  |
+| Descrição| O usuário pode fazer a alteração do tema do sistema.|
+| Entradas | Tema a ser Utilizado: importar do SO ou claro ou escuro.|
+| Origem| Tela de inicio. |
+| Destino  | Tela de inicio |
+| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema do asyncStorage.|
+| Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
+| Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
 | Efeitos colaterais | -  |
 
 
 
 # [Requisitos Não Funcionais de Usuário](#requisitos-não-funcionais-de-usuário)
-
-## Requisito RNF01 - Segurança
-O sistema deve ser seguro e proteger as informações do usuário, com protocolos de segurança para proteger as informações dos usuários, como por exemplo criptografia, com as comunicações entre o usuário e o servidor.<br>
-
-
-## Requisito RNF02 - Compatibilidade 
-O sistema deve ser compatível com varias plataformas como web garantindo uma experiência consistente para todos os usuários.<br>
-
-
-## Requisito RNF03 - Disponibilidade 
-Deve estar disponível 24 horas por dia, 7 dias na semana, com um tempo de inatividade mínimo planejado para manutenção.<br>
-
-
