@@ -91,38 +91,37 @@ Condições | RF06 |
 ## Requisito RF07 - Favoritar serviço
 Condições | RF07 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Função  |.  |
+| Descrição| .|
+| Entradas | .|
+| Origem| . |
+| Destino  |. |
+| Ação| .  | 
+| Pós-Condição | .|
 | Efeitos colaterais | -  |
 
 ## Requisito RF08 - Excluir serviço
 Condições | RF08 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
-| Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
-| Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
-| Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
+| Função  | .  |
+| Descrição| .|
+| Entradas | .|
+| Origem| . |
+| Destino  | . |
+| Ação| .  | 
+| Pós-Condição |.|
 | Efeitos colaterais | -  |
 
 ## Requisito RF09 - Criar agendamento
 Condições | RF09 |
 | ------------- | ------------- |
-| Função  | Editar os campos de dados da empresa já preenchido pelo usuário.  |
-| Descrição| Edição do cadastro da empresa preenchido pelo usuário.|
-| Entradas | Nome(String), CNPJ(String), Texto(String) Logotipo(img), Importar atividades comuns de outros ramos de atividade.(String).|
-| Origem| Após entrar no menu inicial, contendo um botão para fazer a edição do cadastro. |
+| Função  | Permite que o usuário faça a criação de agendamentos |
+| Descrição| O usuário pode fazer a criação de agendamento.|
+| Entradas | Nome(String), Telefone(String), Data(String),Horário(String), Serviços(String). |
+| Origem| Após o menu iniciar  |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| O usuário pode fazer modificações em seu cadastro podendo editar os campos nome(String), importação de atividades de outros ramos(String), porém podendo excluir somente os campos CNPJ e logotipo permanentemente, os dados do cadastro estão salvos em "Estabelecimentos" dentro do banco de dados .|
+| Ação| Ao iniciar a ação, o usuário na tela de criação de agendamento, o mesmo deve preencher os campos necessários para criar Nome(string), telefone(string),Data(String),Horário(String), Serviços(String).
+esses dados serão armazenados no banco de dados na tabela (TBAgendamento), após isso poderá voltar todos os dados para .|
 | Pré-Condição | O usuário deve abrir a aplicação e ter seu cadastro já feito.  | 
 | Pós-Condição | Será armazenado no banco de dados na tabela "Estabelecimentos".|
 | Efeitos colaterais | -  |
