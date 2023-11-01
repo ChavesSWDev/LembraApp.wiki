@@ -57,7 +57,7 @@ Condições | RF04 |
 | Entradas | Nome(String),Ramo(string), tipo de serviço(String).|
 | Origem| Após entrar no menu inicial, contendo um botão para criar o cadastro de serviço. |
 | Destino  | Será redirecionado para a tela do menu inicial. |
-| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" abrirá um campo de <txt> com limite de (50 caracteres) para inserir um nome(String), Ramo(String)com limite de (50 caracteres), Tipo de serviço(String)com limite de (50 caracteres). Após clicar no botão na cor azul "SALVAR", após salvo deve mostrar uma mensagem "Serviço salvo com sucesso!". Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <select> os serviços já criados. Sendo possível criar o serviço independente do ramo de atividade selecionado. Após salvar o serviço, os dados devem ser salvos no banco de dados, na tabela "TBServicos". |
+| Ação| Ao iniciar a ação pela primeira vez, deve-se ter já cadastrado no sistema uma empresa de algum ramo, como pode ver no RF02, a partir desse ponto ao clicar no botão "NOVO SERVIÇO" abrirá um campo de <txt> com limite de (50 caracteres) para inserir um nome(String), Ramo(String)com limite de (50 caracteres), Tipo de serviço(String)com limite de (50 caracteres). Após clicar no botão "Agendar", após salvo deve mostrar uma mensagem "Serviço salvo com sucesso!". Caso não seja a primeira vez que está sendo executado, o usuário pode visualizar em um <dropdonw> com os serviços já criados. Sendo possível criar o serviço independente do ramo de atividade selecionado. Após salvar o serviço, os dados devem ser salvos no banco de dados, na tabela "TBServicos". |
 | Pré-Condição | O usuário deve ter ao menos uma empresa cadastrada.  | 
 | Pós-Condição | Todos os dados devem ser salvos no banco de dados na tabela de "TBServicos".|
 | Efeitos colaterais | - |
@@ -136,6 +136,19 @@ Condições | RF011 |
 | Ação| .|
 | Pré-Condição | | 
 | Pós-Condição | |
+| Efeitos colaterais | -  |
+
+## Requisito RF11 - Excluir agendamento
+Condições | RF11 |
+| ------------- | ------------- |
+| Função  | Permite que o usuário faça a alteração do tema (claro/escuro) para ser utilizado, no sistema.  |
+| Descrição| O usuário pode fazer a alteração do tema do sistema.|
+| Entradas | Tema a ser Utilizado: importar do SO ou claro ou escuro.|
+| Origem| Tela de inicio. |
+| Destino  | Tela de inicio |
+| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema do asyncStorage.|
+| Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
+| Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
 | Efeitos colaterais | -  |
 
 ## Requisito RF12 - Alterar tema
