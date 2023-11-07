@@ -159,7 +159,7 @@ Condições | RF12 |
 | Entradas | Tema a ser Utilizado: importar do SO ou claro ou escuro.|
 | Origem| Tela de inicio. |
 | Destino  | Tela de inicio |
-| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema do asyncStorage.|
+| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema" do asyncStorage.|
 | Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
 | Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
 | Efeitos colaterais | -  |
