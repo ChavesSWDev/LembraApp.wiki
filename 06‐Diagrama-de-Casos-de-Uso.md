@@ -195,23 +195,23 @@ Condições | RF15 |
 | ------------- | ------------- |
 | Função  | Permite o usuário copiar textos genéricos de dados de algum atendimento.  |
 | Descrição| O usuário pode fazer copiar textos genéricos de dados de algum atendimento para colar em outros aplicativos.|
-| Entradas | .|
-| Origem| Tela de inicio. |
-| Destino  | Tela de inicio |
-| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema" do asyncStorage.|
-| Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
-| Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
-| Efeitos colaterais | -  |
+| Entradas | O texto a ser inserido no novo campo .|
+| Origem| Tela de agendamentos. |
+| Destino  | Tela de menu Agendamentos. |
+| Ação | Ao iniciar o a ação, deve-se verificar qual agendamento será feita a copia do texto, após a escolha o usuário poderá fazer a copia selecionado área a ser copiada utilizando o botão copiar do agendamento especificado, também podendo fazer a alteração do texto, sem modificar o código fonte. Após poderá ser colado em outras aplicações como chat de conversas.  |
+| Pré-Condição | O usuário já deve ter feito um agendamento.  | 
+| Pós-Condição | O usuário será redirecionado para tela de agendamentos .|
+| Efeitos colaterais | Nenhum. |
 
 ## Requisito RF16 - Listar Clientes
 Condições | RF16 |
 | ------------- | ------------- |
-| Função  | Permite que o usuário faça a alteração do tema (claro/escuro) para ser utilizado, no sistema.  |
-| Descrição| O usuário pode fazer a alteração do tema do sistema.|
-| Entradas | Tema a ser Utilizado: importar do SO ou claro ou escuro.|
-| Origem| Tela de inicio. |
-| Destino  | Tela de inicio |
-| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema" do asyncStorage.|
+| Função  | Permite que o usuário ver a lista de todos os clientes atendidos.   |
+| Descrição|  Permite que o usuário ver a lista de todos os clientes atendidos por nome e telefone em  ordem alfabética. |
+| Entradas | Nome(String), Telefone(int).|
+| Origem| Tela de agendamentos. |
+| Destino  | Menu de opções |
+| Ação | Ao iniciar a ação, .|
 | Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
 | Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
 | Efeitos colaterais | -  |
