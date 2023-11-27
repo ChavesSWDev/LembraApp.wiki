@@ -2,7 +2,7 @@
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br>
 
-![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/incremento0004.png)<br><br>
+![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/incrementoAtualizado.png)<br><br>
 
 # Requisitos Funcionais
 
@@ -198,7 +198,7 @@ Condições | RF15 |
 | Entradas | O texto a ser inserido no novo campo .|
 | Origem| Tela de agendamentos. |
 | Destino  | Tela de menu Agendamentos. |
-| Ação | Ao iniciar o a ação, deve-se verificar qual agendamento será feita a copia do texto, após a escolha o usuário poderá fazer a copia selecionado área a ser copiada utilizando o botão copiar do agendamento especificado, também podendo fazer a alteração do texto, sem modificar o código fonte. Após poderá ser colado em outras aplicações como chat de conversas.  |
+| Ação | Ao iniciar o a ação, deve-se verificar qual agendamento será feita a copia do texto, após a escolha o usuário poderá fazer a copia selecionado área a ser copiada utilizando o botão copiar do agendamento especificado, também podendo fazer a alteração do texto, sem modificar o código fonte. Após uma mensagem em pop-up "copiado com sucesso", após poderá ser colado em outras aplicações como chat de conversas.  |
 | Pré-Condição | O usuário já deve ter feito um agendamento.  | 
 | Pós-Condição | O usuário será redirecionado para tela de agendamentos .|
 | Efeitos colaterais | Nenhum. |
@@ -211,36 +211,49 @@ Condições | RF16 |
 | Entradas | Nome(String), Telefone(int).|
 | Origem| Tela de agendamentos. |
 | Destino  | Menu de opções |
-| Ação | Ao iniciar a ação, .|
-| Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
-| Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
-| Efeitos colaterais | -  |
+| Ação | Ao iniciar a ação, o usuário pode pressionar o botão "listar clientes", após devera exibir de forma organizada todos os clientes atendidos em ordem alfabética. Sendo exibido por nome(String) e numero de telefone(int), os dados serão salvos no banco de dados na tabela "TBListaClientes".|
+| Pré-Condição | Ter ao menos um cliente cadastrado.  | 
+| Pós-Condição | O usuário pode ver todos os clientes atendidos.|
+| Efeitos colaterais | Nenhum.  |
 
 ## Requisito RF17 - Restaurar 
 Condições | RF17 |
 | ------------- | ------------- |
-| Função  | Permite que o usuário faça a alteração do tema (claro/escuro) para ser utilizado, no sistema.  |
-| Descrição| O usuário pode fazer a alteração do tema do sistema.|
-| Entradas | Tema a ser Utilizado: importar do SO ou claro ou escuro.|
-| Origem| Tela de inicio. |
-| Destino  | Tela de inicio |
-| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema" do asyncStorage.|
-| Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
-| Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
-| Efeitos colaterais | -  |
+| Função  |   |
+| Descrição| |
+| Entradas | |
+| Origem|  |
+| Destino  |  |
+| Ação | .|
+| Pré-Condição |   | 
+| Pós-Condição | .|
+| Efeitos colaterais | Nenhum. |
 
 ## Requisito RF18 - Fazer Backup
 Condições | RF18 |
 | ------------- | ------------- |
-| Função  | Permite que o usuário faça a alteração do tema (claro/escuro) para ser utilizado, no sistema.  |
-| Descrição| O usuário pode fazer a alteração do tema do sistema.|
-| Entradas | Tema a ser Utilizado: importar do SO ou claro ou escuro.|
-| Origem| Tela de inicio. |
-| Destino  | Tela de inicio |
-| Ação | Ao iniciar o programa pela primeira vez, deve-se verificar qual o tema do SO e o utilizar. Essa informação será armazenada na chave "tema" do asyncStorage.|
-| Pré-Condição | O cadastro do usuário já deve ter sido realizado.  | 
-| Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
-| Efeitos colaterais | -  |
+| Função  |  |
+| Descrição| .|
+| Entradas | .|
+| Origem| . |
+| Destino  |  |
+| Ação | .|
+| Pré-Condição | .  | 
+| Pós-Condição | .|
+| Efeitos colaterais | Nenhum.  |
+
+## Requisito RF19 - Filtrar Clientes
+Condições | RF19 |
+| ------------- | ------------- |
+| Função  | .  |
+| Descrição| .|
+| Entradas | .|
+| Origem| . |
+| Destino  |  |
+| Ação | .|
+| Pré-Condição | .  | 
+| Pós-Condição | .|
+| Efeitos colaterais | Nenhum.  |
 
 
 
