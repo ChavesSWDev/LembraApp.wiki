@@ -2,7 +2,7 @@
 
 As funcionalidades que o usuário poderá executar no sistema serão descritas nesta seção. Na figura abaixo, será exibido um diagrama de casos de uso do sistema desenvolvido, mostrando todas as possibilidades de utilização que o usuário poderá exercer.<br><br>
 
-![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/download.png)<br><br>
+![Diagrama de Casos de Uso](https://github.com/ChavesSWDev/LembraApp/blob/master/assets/Imagens/Principal.png)<br><br>
 
 # Requisitos Funcionais
 
@@ -164,21 +164,9 @@ Condições | RF12 |
 | Pós-Condição | O tema utilizado em todas as telas do aplicativo deve ser de acordo com a última escolha do usuário.|
 | Efeitos colaterais | Nenhum. |
 
-## Requisito RF13 - Vincular Colaborador 
-Condições | RF13 |
-| ------------- | ------------- |
-| Função  |   |
-| Descrição| |
-| Entradas | |
-| Origem|  |
-| Destino  | |
-| Ação | |
-| Pré-Condição | | 
-| Pós-Condição | |
-| Efeitos colaterais | -  |
 
-## Requisito RF14 - Criar Atendimentos
-Condições | RF14 |
+## Requisito RF13 - Criar Atendimentos
+Condições | RF13 |
 | ------------- | ------------- |
 | Função  |   |
 | Descrição| |
@@ -190,8 +178,8 @@ Condições | RF14 |
 | Pós-Condição | |
 | Efeitos colaterais | -  |
 
-## Requisito RF15 - Copiar Texto de Atendimentos  
-Condições | RF15 |
+## Requisito RF14 - Copiar Texto de Atendimentos  
+Condições | RF14 |
 | ------------- | ------------- |
 | Função  | Permite o usuário copiar textos genéricos de dados de algum atendimento.  |
 | Descrição| O usuário pode fazer copiar textos genéricos de dados de algum atendimento para colar em outros aplicativos.|
@@ -203,8 +191,8 @@ Condições | RF15 |
 | Pós-Condição | O usuário será redirecionado para tela de agendamentos .|
 | Efeitos colaterais | Nenhum. |
 
-## Requisito RF16 - Listar Clientes
-Condições | RF16 |
+## Requisito RF15 - Listar Clientes
+Condições | RF15 |
 | ------------- | ------------- |
 | Função  | Permite que o usuário ver a lista de todos os clientes atendidos.   |
 | Descrição|  Permite que o usuário ver a lista de todos os clientes atendidos por nome e telefone em  ordem alfabética. |
@@ -216,8 +204,8 @@ Condições | RF16 |
 | Pós-Condição | O usuário pode ver todos os clientes atendidos.|
 | Efeitos colaterais | Nenhum.  |
 
-## Requisito RF17 - Restaurar 
-Condições | RF17 |
+## Requisito RF16 - Restaurar 
+Condições | RF16 |
 | ------------- | ------------- |
 | Função  |   |
 | Descrição| |
@@ -229,8 +217,8 @@ Condições | RF17 |
 | Pós-Condição | .|
 | Efeitos colaterais | Nenhum. |
 
-## Requisito RF18 - Fazer Backup
-Condições | RF18 |
+## Requisito RF17 - Fazer Backup
+Condições | RF17 |
 | ------------- | ------------- |
 | Função  |  |
 | Descrição| .|
@@ -242,8 +230,8 @@ Condições | RF18 |
 | Pós-Condição | .|
 | Efeitos colaterais | Nenhum.  |
 
-## Requisito RF19 - Filtrar Clientes
-Condições | RF19 |
+## Requisito RF18 - Filtrar Clientes
+Condições | RF18 |
 | ------------- | ------------- |
 | Função  | .  |
 | Descrição| .|
