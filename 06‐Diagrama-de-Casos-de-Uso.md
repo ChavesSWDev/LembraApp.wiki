@@ -190,7 +190,7 @@ Condições | RF14 |
 | Pós-Condição | |
 | Efeitos colaterais | -  |
 
-## Requisito RF15 - Copiar Atendimentos  
+## Requisito RF15 - Copiar Texto de Atendimentos  
 Condições | RF15 |
 | ------------- | ------------- |
 | Função  | Permite o usuário copiar textos genéricos de dados de algum atendimento.  |
