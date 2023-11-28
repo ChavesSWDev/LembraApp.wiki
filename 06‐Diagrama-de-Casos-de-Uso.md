@@ -194,14 +194,14 @@ Condições | RF14 |
 ## Requisito RF15 - Listar Clientes
 Condições | RF15 |
 | ------------- | ------------- |
-| Função  | Permite que o usuário ver a lista de todos os clientes atendidos.   |
-| Descrição|  Permite que o usuário ver a lista de todos os clientes atendidos por nome e telefone em  ordem alfabética. |
-| Entradas | Nome(String), Telefone(int).|
-| Origem| Tela de agendamentos. |
-| Destino  | Menu de opções |
-| Ação | Ao iniciar a ação, o usuário pode pressionar o botão "listar clientes", após devera exibir de forma organizada todos os clientes atendidos em ordem alfabética. Sendo exibido por nome(String) e numero de telefone(int), os dados serão salvos no banco de dados na tabela "Agendamentos".|
-| Pré-Condição | Ter ao menos um cliente cadastrado.  | 
-| Pós-Condição | O usuário pode ver todos os clientes atendidos.|
+| Função  | Permite que o usuário liste os clientes que tenham o agendamento dado como "Atendido".   |
+| Descrição|  Permite que o usuário liste os clientes que tenham o agendamento dado como "Atendido", filtrando por Ano e Mes ou visualizando TODOS os dados cadastrados até o momento no aplicativo, sendo esses dados mostrados em ordem alfabética. |
+| Entradas | Ano(int) Mes(int).|
+| Origem| Tela Principal. |
+| Destino  | Tela de Opções |
+| Ação | Ao iniciar a ação, o usuário irá escolher entre os botões Picker Ano e Picker Mês para selecionar o filtro de ano e mês que ele deseja recuperar os dados, e por fim clicar no botão "Pesquisar" que irá realizar a pesquisa de acordo com o filtro de ano e mês, retornando os dados ao usuário. |
+| Pré-Condição | Ter ao menos um agendamento com o Status "Atendido" para retornar um dado positivo e ter um estabelecimento cadastrado para ser possível navegar até a página de Opções.  | 
+| Pós-Condição | O usuário vai poder visualizar todos dados pesquisados, sendo eles positivos ou não. |
 | Efeitos colaterais | Nenhum.  |
 
 ## Requisito RF16 - Restaurar 
@@ -220,27 +220,14 @@ Condições | RF16 |
 ## Requisito RF17 - Fazer Backup
 Condições | RF17 |
 | ------------- | ------------- |
-| Função  | Permite que o usuário grave um backup do estado atual do aplicativo no dispositivo.  |
-| Descrição| Permite que o usuário grave um backup do estado atual do aplicativo no dispositivo, sendo ele todos os dados cadastrados do estabelecimento, incluindo os agendamentos cadastrados e colaboradores |
-| Entradas | .|
-| Origem| . |
-| Destino  |  |
-| Ação | .|
-| Pré-Condição | .  | 
-| Pós-Condição | .|
-| Efeitos colaterais | Nenhum.  |
-
-## Requisito RF18 - Filtrar Clientes
-Condições | RF18 |
-| ------------- | ------------- |
-| Função  | .  |
-| Descrição| .|
-| Entradas | .|
-| Origem| . |
-| Destino  |  |
-| Ação | .|
-| Pré-Condição | .  | 
-| Pós-Condição | .|
+| Função  | Permite que o usuário grave um backup do estado atual do aplicativo no dispositivo e também possa recuperá-lo posteriormente.  |
+| Descrição| Permite que o usuário grave um backup do estado atual do aplicativo no dispositivo, sendo ele todos os dados cadastrados do estabelecimento, incluindo os agendamentos cadastrados e colaboradores e posteriormente ele pode também recuperar todos esses dados. |
+| Entradas | onPress() |
+| Origem| Tela Principal. |
+| Destino  | Tela de Opções. |
+| Ação | Ao iniciar a ação, o usuário pode pressionar o botão "Backup" que irá realizar uma função que pega todos os dados de todas as tabelas do banco de dados, salva os dados com a biblioteca FileSystem do expo file system, salvando o arquivo em formato json no próprio aparelho e posteriormente, ao pressionar o botão "Restaurar Backup" o usuário automaticamente irá recuperar os dados do Backup realizado que irá sobrepor todos os dados atuais, ou seja, os dados do aplicativo serão os dados do backup.  |
+| Pré-Condição | Ter o estabelecimento cadastrado. | 
+| Pós-Condição | Após, o usuário pode continuar usando o sistema normalmente, pois o backup estará feito e o usuário é livre para continuar exercendo as atividades normalmente, podendo restaurar o backup a qualquer momento desejado. |
 | Efeitos colaterais | Nenhum.  |
 
 
