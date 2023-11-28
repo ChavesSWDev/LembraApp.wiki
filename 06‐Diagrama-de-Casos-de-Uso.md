@@ -199,7 +199,7 @@ Condições | RF15 |
 | Entradas | Nome(String), Telefone(int).|
 | Origem| Tela de agendamentos. |
 | Destino  | Menu de opções |
-| Ação | Ao iniciar a ação, o usuário pode pressionar o botão "listar clientes", após devera exibir de forma organizada todos os clientes atendidos em ordem alfabética. Sendo exibido por nome(String) e numero de telefone(int), os dados serão salvos no banco de dados na tabela "TBListaClientes".|
+| Ação | Ao iniciar a ação, o usuário pode pressionar o botão "listar clientes", após devera exibir de forma organizada todos os clientes atendidos em ordem alfabética. Sendo exibido por nome(String) e numero de telefone(int), os dados serão salvos no banco de dados na tabela "Agendamentos".|
 | Pré-Condição | Ter ao menos um cliente cadastrado.  | 
 | Pós-Condição | O usuário pode ver todos os clientes atendidos.|
 | Efeitos colaterais | Nenhum.  |
