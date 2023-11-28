@@ -207,21 +207,21 @@ Condições | RF15 |
 ## Requisito RF16 - Restaurar 
 Condições | RF16 |
 | ------------- | ------------- |
-| Função  |   |
-| Descrição| |
-| Entradas | |
-| Origem|  |
-| Destino  |  |
-| Ação | .|
-| Pré-Condição |   | 
-| Pós-Condição | .|
+| Função  | Permite que o usuário restaure o sistema para o estado padrão.  |
+| Descrição| Permite que o usuário restaure o sistema para o estado padrão, resetando todos os dados de estabelecimento, agendamentos, serviços, colaboradores, etc |
+| Entradas | onPress() |
+| Origem| Tela principal  |
+| Destino  | Tela de Opções  |
+| Ação | Ao iniciar a ação, o usuário pode pressionar o botão "Resetar", posteriormente irá mostrar uma mensagem explicando o que essa ação pode realizar, o quão perigosa ela é, pois essa ação irá EXCLUIR TODOS os dados cadastrados no sistema, de todas as tabelas do banco de dados, e se o usuário realmente deseja realizar a ação, clicando no Sim para confirmar ou no Cancelar para cancelar a ação. |
+| Pré-Condição | Ter ao menos um estabelecimento cadastrado.  | 
+| Pós-Condição | O usuário irá poder criar um novo estabelecimento, pois todos os dados terão sido apagados do sistema. |
 | Efeitos colaterais | Nenhum. |
 
 ## Requisito RF17 - Fazer Backup
 Condições | RF17 |
 | ------------- | ------------- |
-| Função  |  |
-| Descrição| .|
+| Função  | Permite que o usuário grave um backup do estado atual do aplicativo no dispositivo.  |
+| Descrição| Permite que o usuário grave um backup do estado atual do aplicativo no dispositivo, sendo ele todos os dados cadastrados do estabelecimento, incluindo os agendamentos cadastrados e colaboradores |
 | Entradas | .|
 | Origem| . |
 | Destino  |  |
